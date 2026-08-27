@@ -1,0 +1,373 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Rahul Kumar",
+            "email": "rahul@example.com",
+            "age": 21,
+            "gender": "Male",
+            "course": "B.Tech",
+            "branch": "Computer Science",
+            "semester": 6,
+            "phone": "9876543210",
+            "address": {
+                "city": "Bhubaneswar",
+                "state": "Odisha",
+                "country": "India"
+            },
+            "attendance": {
+                "overall": 87,
+                "python": 92,
+                "database": 85,
+                "machine_learning": 88,
+                "web_development": 83
+            },
+            "marks": {
+                "python": 85,
+                "database": 78,
+                "machine_learning": 91,
+                "web_development": 88
+            },
+            "assignments": {
+                "total": 20,
+                "completed": 17,
+                "pending": 3
+            },
+            "upcoming_exams": [
+                {
+                    "subject": "Machine Learning",
+                    "date": "2026-09-05"
+                },
+                {
+                    "subject": "Database Management",
+                    "date": "2026-09-10"
+                }
+            ],
+            "status": "Active"
+        },
+        {
+            "id": 2,
+            "name": "Priya Sharma",
+            "email": "priya@example.com",
+            "age": 20,
+            "gender": "Female",
+            "course": "B.Tech",
+            "branch": "Information Technology",
+            "semester": 6,
+            "phone": "9876543211",
+            "address": {
+                "city": "Cuttack",
+                "state": "Odisha",
+                "country": "India"
+            },
+            "attendance": {
+                "overall": 91,
+                "python": 94,
+                "database": 89,
+                "machine_learning": 92,
+                "web_development": 90
+            },
+            "marks": {
+                "python": 92,
+                "database": 87,
+                "machine_learning": 95,
+                "web_development": 90
+            },
+            "assignments": {
+                "total": 20,
+                "completed": 19,
+                "pending": 1
+            },
+            "upcoming_exams": [
+                {
+                    "subject": "Machine Learning",
+                    "date": "2026-09-05"
+                },
+                {
+                    "subject": "Database Management",
+                    "date": "2026-09-10"
+                }
+            ],
+            "status": "Active"
+        },
+        {
+            "id": 3,
+            "name": "Amit Das",
+            "email": "amit@example.com",
+            "age": 22,
+            "gender": "Male",
+            "course": "BCA",
+            "branch": "Computer Application",
+            "semester": 4,
+            "phone": "9876543212",
+            "address": {
+                "city": "Puri",
+                "state": "Odisha",
+                "country": "India"
+            },
+            "attendance": {
+                "overall": 76,
+                "python": 80,
+                "database": 72,
+                "machine_learning": 75,
+                "web_development": 77
+            },
+            "marks": {
+                "python": 72,
+                "database": 68,
+                "machine_learning": 75,
+                "web_development": 79
+            },
+            "assignments": {
+                "total": 20,
+                "completed": 14,
+                "pending": 6
+            },
+            "upcoming_exams": [
+                {
+                    "subject": "Machine Learning",
+                    "date": "2026-09-05"
+                },
+                {
+                    "subject": "Database Management",
+                    "date": "2026-09-10"
+                }
+            ],
+            "status": "Active"
+        },
+        {
+            "id": 4,
+            "name": "Sneha Patel",
+            "email": "sneha@example.com",
+            "age": 21,
+            "gender": "Female",
+            "course": "B.Tech",
+            "branch": "Electronics",
+            "semester": 6,
+            "phone": "9876543213",
+            "address": {
+                "city": "Rourkela",
+                "state": "Odisha",
+                "country": "India"
+            },
+            "attendance": {
+                "overall": 84,
+                "python": 86,
+                "database": 82,
+                "machine_learning": 81,
+                "web_development": 87
+            },
+            "marks": {
+                "python": 81,
+                "database": 84,
+                "machine_learning": 86,
+                "web_development": 89
+            },
+            "assignments": {
+                "total": 20,
+                "completed": 16,
+                "pending": 4
+            },
+            "upcoming_exams": [
+                {
+                    "subject": "Machine Learning",
+                    "date": "2026-09-05"
+                },
+                {
+                    "subject": "Database Management",
+                    "date": "2026-09-10"
+                }
+            ],
+            "status": "Active"
+        },
+        {
+            "id": 5,
+            "name": "Arjun Singh",
+            "email": "arjun@example.com",
+            "age": 23,
+            "gender": "Male",
+            "course": "MCA",
+            "branch": "Computer Science",
+            "semester": 2,
+            "phone": "9876543214",
+            "address": {
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India"
+            },
+            "attendance": {
+                "overall": 79,
+                "python": 82,
+                "database": 76,
+                "machine_learning": 80,
+                "web_development": 78
+            },
+            "marks": {
+                "python": 78,
+                "database": 74,
+                "machine_learning": 82,
+                "web_development": 85
+            },
+            "assignments": {
+                "total": 20,
+                "completed": 15,
+                "pending": 5
+            },
+            "upcoming_exams": [
+                {
+                    "subject": "Machine Learning",
+                    "date": "2026-09-05"
+                },
+                {
+                    "subject": "Database Management",
+                    "date": "2026-09-10"
+                }
+            ],
+            "status": "Active"
+        },
+        {
+            "id": 6,
+            "name": "prem",
+            "email": "padalprem@gmail.com",
+            "age": 18,
+            "course": "Btech",
+            "branch": "CSE"
+        },
+        {
+            "id": 7,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 8,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 9,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 10,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 11,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 12,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 13,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 14,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 15,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 16,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 17,
+            "name": "Prahul",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 18,
+            "name": "Prahul",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 19,
+            "name": "Prahul",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 20,
+            "name": "Prahul",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 21,
+            "name": "Prahul",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 22,
+            "name": "Prahul",
+            "email": "prem@gmail.com",
+            "age": 18,
+            "course": "BTech",
+            "branch": "CSE"
+        },
+        {
+            "id": 23,
+            "name": "Prem",
+            "email": "prem@gmail.com",
+            "age": 23,
+            "course": "btech",
+            "branch": "cse"
+        }
+    ]
+}
